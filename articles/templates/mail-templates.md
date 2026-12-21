@@ -97,4 +97,3 @@ Una vez que se crea la anulación, puedes ajustar el diseño y los estilos de tu
 | Usuarios: Nuevo Usuario | Usuario - Joomla! | Enviado a un nuevo usuario cuando es creado en el backend. |
 
 *Traducido por openai.com*
-
